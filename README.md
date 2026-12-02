@@ -36,3 +36,14 @@ Ganti kredensial demo, SECRET_KEY, dan tambahkan perlindungan keamanan yang sesu
 ## Catatan
 Data awal adalah data contoh. Ubah melalui Dashboard Admin setelah menjalankan aplikasi.
 Untuk hosting, gunakan layanan yang mendukung aplikasi Python/Flask dan konfigurasi database serta secret key sesuai panduan penyedia hosting.
+
+## Identitas Pembuat
+
+- Nama: Fatih Abu Dzar Praja Wibawa
+- Program Studi: Informatika
+- Mata Kuliah: Prakpemweb
+- Tugas: Ujian Tengah Semester (UTS)
+
+## Repository
+
+Source code project ini tersedia di GitHub.
